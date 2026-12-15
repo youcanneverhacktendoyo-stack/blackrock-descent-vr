@@ -36,6 +36,7 @@ mkdir -p "$OUT/apk"
   --min-sdk-version 29 \
   --target-sdk-version 35 \
   --version-code 1 \
+  --rename-manifest-package com.blackrock.descent \
   --version-name 1.0.0 \
   --auto-add-overlay
 

@@ -4,9 +4,12 @@ project(mtb C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-set(NDK_ROOT "$ENV{NDK_ROOT}")
-if(NOT NDK_ROOT)
-    message(FATAL_ERROR "NDK_ROOT is not set")
+if(DEFINED ENV{NDK_ROOT} AND NOT "$ENV{NDK_ROOT}" STREQUAL "")
+    set(NDK_ROOT "$ENV{NDK_ROOT}")
+elseif(DEFINED ANDROID_NDK AND NOT "${ANDROID_NDK}" STREQUAL "")
+    set(NDK_ROOT "${ANDROID_NDK}")
+else()
+    message(FATAL_ERROR "NDK_ROOT or ANDROID_NDK is not set")
 endif()
 
 add_library(mtb SHARED
