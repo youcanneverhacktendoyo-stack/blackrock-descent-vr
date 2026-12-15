@@ -20,7 +20,7 @@ version:
   review_notes: "Supports controllerless PICO hand tracking + eye gaze as well as PICO controllers."
 
 build:
-  repo_url: ""
+  repo_url: "https://github.com/youcanneverhacktendoyo-stack/blackrock-descent-vr"
   repo_visibility: "public"
   tech_stack: "android_spatial"
   ai_tool: "Codex CLI"
