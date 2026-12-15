@@ -1,0 +1,6 @@
+build/
+dist/*.apk
+dist/captures/*.ppm
+dist/perf/
+.DS_Store
+art/__pycache__/

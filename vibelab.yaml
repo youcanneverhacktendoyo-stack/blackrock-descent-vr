@@ -1,0 +1,32 @@
+app:
+  name: "Blackrock Descent"
+  slogan: "VR Downhill MTB with Hand & Eye Tracking"
+  description: "Experience commercial-grade VR downhill mountain biking across 5 atmospheric stages from snowy alpine peaks to pine forests, red-rock canyons, misty creeks, and an aurora night run. Features controllerless PICO hand & eye tracking, 3D MTB gloves, swept collision physics, 6 unlockable bikes, and persistent career progression."
+  tags:
+    - vibelab_server_vibe_app_tag_competitive
+  category: "game"
+  icon: "dist/vibelab_assets/icon_1024.png"
+  landscape: "dist/vibelab_assets/landscape_2560x1440.png"
+  detail_images:
+    - "dist/vibelab_assets/landscape_2560x1440.png"
+    - "dist/vibelab_assets/detail_menu_2560x1440.png"
+    - "dist/vibelab_assets/detail_world_2560x1440.png"
+  videos: []
+
+version:
+  name: "1.0.0"
+  notes: "Initial release featuring 5 stages (including Aurora Night with bike headlamp), 6 unlockable bikes, career points & finish score breakdown, 3D rider gloves, hand & eye tracking, and swept CCD collision."
+  contact_email: ""
+  review_notes: "Supports controllerless PICO hand tracking + eye gaze as well as PICO controllers."
+
+build:
+  repo_url: ""
+  repo_visibility: "public"
+  tech_stack: "android_spatial"
+  ai_tool: "Codex CLI"
+  ai_model: "gpt-5"
+  features:
+    - hand_tracking
+    - eye_tracking
+    - controller_support
+  teammates: []
