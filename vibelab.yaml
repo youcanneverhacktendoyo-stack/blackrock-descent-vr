@@ -2,7 +2,7 @@ app:
   id: "7719429759423447067"
   name: "Blackrock Descent"
   slogan: "VR Downhill MTB with Hand & Eye Tracking"
-  description: "Experience commercial-grade VR downhill mountain biking across 5 atmospheric stages from snowy alpine peaks to pine forests, red-rock canyons, misty creeks, and an aurora night run. Features controllerless PICO hand & eye tracking, 3D MTB gloves, swept collision physics, 6 unlockable bikes, and persistent career progression."
+  description: "【PICO Space Program 参赛作品】Experience commercial-grade VR downhill mountain biking across 5 atmospheric stages from snowy alpine peaks to pine forests, red-rock canyons, misty creeks, and an aurora night run. Features controllerless PICO hand & eye tracking, 3D MTB gloves, swept collision physics, 6 unlockable bikes, and persistent career progression."
   tags:
     - vibelab_server_vibe_app_tag_competitive
   category: "game"
